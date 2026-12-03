@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FeederFlow Pune
 
 A feeder-demand planning and pooled-pickup system for **Pune Metro** stations, built for the Pune Metro Urban Mobility (last-mile connectivity) hackathon.
@@ -107,3 +108,6 @@ gcloud run deploy feederflow-pune \
 ```
 
 Health check endpoint: `GET /health` -> `{"status": "ok"}`.
+=======
+# FeederFlow
+>>>>>>> 3fc3d916515c8c55965918359804dad83438b9ee
