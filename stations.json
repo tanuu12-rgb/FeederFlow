@@ -1,0 +1,33 @@
+{
+  "_comment": "PLACEHOLDER STATION COORDINATES: All coordinates below are unverified defaults for Pune Metro stations. Please verify and edit lat/lng before any operational use, and set verified=true once checked.",
+  "stations": [
+    {
+      "id": "pcmc",
+      "name": "PCMC",
+      "line": "Purple Line",
+      "lat": 18.6298,
+      "lng": 73.7997,
+      "verified": false,
+      "notes": "Pimpri-Chinchwad Municipal Corporation terminal station"
+    },
+    {
+      "id": "vanaz",
+      "name": "Vanaz",
+      "line": "Aqua Line",
+      "lat": 18.5089,
+      "lng": 73.8037,
+      "verified": false,
+      "notes": "Vanaz terminal station (Kothrud)"
+    },
+    {
+      "id": "swargate",
+      "name": "Swargate",
+      "line": "Purple Line",
+      "lat": 18.5018,
+      "lng": 73.8636,
+      "verified": false,
+      "notes": "Swargate multimodal hub station"
+    }
+  ]
+}
+

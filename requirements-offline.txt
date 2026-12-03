@@ -1,0 +1,6 @@
+-r requirements.txt
+osmnx>=1.9.0
+geopandas>=1.0.0
+shapely>=2.0.0
+networkx>=3.0
+

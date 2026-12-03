@@ -1,0 +1,135 @@
+{
+  "_comment": "PLACEHOLDER ASSUMPTIONS: Every parameter in this file is an unvalidated placeholder for hackathon simulation purposes and must be validated against Maha Metro surveys and operational data.",
+  "demand_model": {
+    "walking_speed_m_per_min": 75,
+    "isochrone_minutes": [10, 20],
+    "conversion_rate": {
+      "low": 0.04,
+      "central": 0.08,
+      "high": 0.13
+    },
+    "feeder_share": {
+      "low": 0.18,
+      "central": 0.28,
+      "high": 0.40
+    },
+    "time_bands": {
+      "morning_peak": {
+        "label": "Morning Peak (08:00-11:00)",
+        "hours": 3,
+        "profiles": {
+          "residential_heavy": { "inbound": 0.65, "outbound": 0.15 },
+          "office_heavy": { "inbound": 0.20, "outbound": 0.55 },
+          "mixed": { "inbound": 0.42, "outbound": 0.35 }
+        }
+      },
+      "midday": {
+        "label": "Midday (11:00-17:00)",
+        "hours": 6,
+        "profiles": {
+          "residential_heavy": { "inbound": 0.20, "outbound": 0.20 },
+          "office_heavy": { "inbound": 0.20, "outbound": 0.20 },
+          "mixed": { "inbound": 0.22, "outbound": 0.22 }
+        }
+      },
+      "evening_peak": {
+        "label": "Evening Peak (17:00-20:00)",
+        "hours": 3,
+        "profiles": {
+          "residential_heavy": { "inbound": 0.15, "outbound": 0.65 },
+          "office_heavy": { "inbound": 0.60, "outbound": 0.25 },
+          "mixed": { "inbound": 0.36, "outbound": 0.43 }
+        }
+      }
+    },
+    "catchment_weights": {
+      "building_footprint_sqm_weight": 0.05,
+      "office_poi_weight": 12.0,
+      "college_poi_weight": 18.0,
+      "hospital_poi_weight": 10.0,
+      "ring_10_min_feeder_factor": 0.45,
+      "ring_20_min_feeder_factor": 1.0
+    }
+  },
+  "pooling": {
+    "min_riders_confirmed": 4,
+    "slot_minutes": 10,
+    "max_cluster_radius_m": 200,
+    "default_sim_riders": 300,
+    "default_seed": 42,
+    "shuttle_fare_inr": {
+      "base": 15,
+      "per_km": 4,
+      "min": 15,
+      "max": 35
+    }
+  },
+  "fleet_allocation": {
+    "bus_capacity_seats": 32,
+    "load_factor": 0.75,
+    "round_trip_time_min": 30,
+    "trips_per_bus_per_hour": 2.0,
+    "min_bus_corridor_demand_per_hr": 45,
+    "default_fleet_size": 12
+  },
+  "commuter_modes": {
+    "walk": {
+      "label": "Walk",
+      "speed_kmh": 4.5,
+      "base_fare_inr": 0,
+      "per_km_inr": 0,
+      "wait_min_range": [0, 0]
+    },
+    "shared_auto": {
+      "label": "Shared Auto",
+      "speed_kmh": 18.0,
+      "base_fare_inr": 15,
+      "per_km_inr": 6,
+      "wait_min_range": [4, 12]
+    },
+    "pooled_shuttle": {
+      "label": "Pooled Shuttle",
+      "speed_kmh": 20.0,
+      "base_fare_inr": 15,
+      "per_km_inr": 4,
+      "wait_min_range": [3, 10]
+    },
+    "feeder_bus": {
+      "label": "Feeder Bus",
+      "speed_kmh": 16.0,
+      "base_fare_inr": 10,
+      "per_km_inr": 0,
+      "wait_min_range": [8, 20]
+    }
+  },
+  "metro_basic": {
+    "lines": {
+      "Purple Line": {
+        "stations": [
+          "PCMC", "Sant Tukaram Nagar", "Bhosari", "Kasarwadi", "Phugewadi",
+          "Dapodi", "Bopodi", "Khadki", "Range Hill", "Shivajinagar",
+          "Civil Court", "Budhwar Peth", "Mandai", "Swargate"
+        ],
+        "peak_headway_min": 7,
+        "offpeak_headway_min": 12
+      },
+      "Aqua Line": {
+        "stations": [
+          "Vanaz", "Anand Nagar", "Ideal Colony", "Nal Stop", "Garware College",
+          "Deccan Gymkhana", "Chhatrapati Sambhaji Udyan", "PMC", "Civil Court",
+          "Mangalwar Peth", "Pune Railway Station", "Ruby Hall Clinic",
+          "Bund Garden", "Yerwada", "Kalyani Nagar", "Ramwadi"
+        ],
+        "peak_headway_min": 8,
+        "offpeak_headway_min": 15
+      }
+    },
+    "fare_slabs_inr": [
+      { "max_stations": 2, "fare": 10 },
+      { "max_stations": 5, "fare": 20 },
+      { "max_stations": 10, "fare": 30 },
+      { "max_stations": 99, "fare": 35 }
+    ]
+  }
+}
+
