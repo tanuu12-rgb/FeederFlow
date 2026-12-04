@@ -1,5 +1,13 @@
-# FeederFlow Pune 🚇
+# FeederFlow Pune 
 ### AI-Powered Feeder Demand Planning and Last-Mile Connectivity Platform
+
+## Live demo
+https://feederflow.onrender.com/
+
+Note: hosted on a free tier. If the app has been idle, the first load can take up to a minute while the server wakes up. Please wait and refresh once.
+
+## Source code
+https://github.com/tanuu12-rgb/FeederFlow
 
 ## About the Project
 
@@ -63,7 +71,7 @@ The interface also provides:
 - Estimated train frequency information.
 - Basic metro fare calculator.
 
-### 6. Gemini AI Integration 🤖
+### 6. Gemini AI Integration 
 
 Google Gemini is used as an AI assistant to make the platform easier to understand and use.
 
